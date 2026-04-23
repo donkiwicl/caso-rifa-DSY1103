@@ -1,5 +1,7 @@
 package dev.rampmaster.rifa.controller;
 
+import dev.rampmaster.rifa.DTO.RifaDTO;
+import dev.rampmaster.rifa.DTO.RifaNewDTO;
 import dev.rampmaster.rifa.model.Rifa;
 import dev.rampmaster.rifa.service.RifaService;
 import jakarta.validation.Valid;
@@ -22,7 +24,7 @@ public class RifaController {
     }
 
     @PostMapping
-    public ResponseEntity<Rifa> createRifa(@Valid @RequestBody Rifa rifa) {
+    public ResponseEntity<RifaDTO> createRifa(@Valid @RequestBody RifaNewDTO rifa) {
         return ResponseEntity.ok(rifaService.createRifa(rifa));
     }
 
